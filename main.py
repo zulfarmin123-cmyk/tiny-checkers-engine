@@ -43,7 +43,7 @@ def ev(a,me):
  s=0
  for i,p in enumerate(a):
   if p:
-   r=xy(i)[0];v=300 if p.isupper() else 100+(r if p=='b' else 7-r)*5
+   r=xy(i)[0];v=320 if p.isupper() else 100+(r if p=='b' else 7-r)*5
    s+=v if p.lower()==me else -v
  return s
 def search(a,side,me,d,al,be):
